@@ -34,12 +34,12 @@
         "url": "https://drive.google.com/file/d/1Elr2GHP-gAbG0s1xIutMYYoEuzgtbIR_/view?usp=sharing"
       },
       {
-      "texte": "Horaires Sprint",
-      "url": "https://cdco89.fr/wp-content/uploads/2026/11/Horaires-depart-Clubs-Sprint-St-Fargeau-2026.html"
+      "texte": "",
+      "url": ""
       },
       {
-        "texte": "Consignes Sprint",
-        "url": "https://cdco89.fr/wp-content/uploads/2026/11/Consignes-course-SPRINT-St-Fargeau-v2.pdf"
+        "texte": "",
+        "url": ""
       },
       {
       "texte": "",
@@ -58,7 +58,7 @@
         "url": ""
       }
     ],
-    "maj": "22/11/2026 09:05"
+    "maj": "30/11/2026 07:30"
   },
 
   "groupe3": {
@@ -78,12 +78,12 @@
         "url": "https://drive.google.com/file/d/1RgZe7EyrGk7A5q67RBb5HkmcBq2S-s2J/view?usp=sharing"
       },
       {
-        "texte": "Horaires MD",
+        "texte": "",
         "url": ""
       },
       {
-        "texte": "Consignes MD",
-        "url": "https://cdco89.fr/wp-content/uploads/2026/11/Consignes-course-MD-St-Fargeau-v2.pdf"
+        "texte": "",
+        "url": ""
       },
       {
         "texte": "",
@@ -98,7 +98,7 @@
         "url": ""
       }
     ],
-    "maj": "22/11/2026 09:05"
+    "maj": "30/11/2026 07:30"
   },
 
     "groupe4": {
